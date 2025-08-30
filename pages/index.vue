@@ -7,6 +7,7 @@
       cta-label="Jetzt anfragen"
       cta-href="#kontakt"
       video-url="https://videos.pexels.com/video-files/2657691/2657691-uhd_2560_1440_25fps.mp4"
+      :google-rating="{ rating: '5.0', reviewCount: '140' }"
     />
 
     <PartnerLogos />
