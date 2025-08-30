@@ -59,7 +59,7 @@
         <div>
           <h3 class="font-semibold text-foreground mb-4">Kontakt</h3>
           <ul class="space-y-2 text-sm">
-            <li class="text-muted-foreground">📧 info@aserequebola.de</li>
+            <li class="text-muted-foreground">📧 kontakt@asere.de</li>
             <li class="text-muted-foreground">📱 +49 89 123 456 789</li>
             <li class="text-muted-foreground">📍 München, Deutschland</li>
             <li>
