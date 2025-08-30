@@ -10,5 +10,7 @@
     />
 
     <PartnerLogos />
+
+    <MenuHighlights />
   </div>
 </template>
