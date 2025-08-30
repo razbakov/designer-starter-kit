@@ -3,12 +3,12 @@
     class="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60"
   >
     <div
-      class="container flex h-16 max-w-screen-2xl items-center justify-between"
+      class="container flex h-24 max-w-screen-2xl items-center justify-between"
     >
       <!-- Logo Section -->
       <div class="flex items-center space-x-2">
         <NuxtLink to="/" class="flex items-center">
-          <img src="/logo.png" alt="Asere Que Bola" class="h-12 w-auto" />
+          <img src="/logo.png" alt="Asere Que Bola" class="h-20 w-auto" />
         </NuxtLink>
       </div>
 
