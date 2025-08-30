@@ -98,7 +98,7 @@
             title="Empanadillas Criollas"
             subtitle="Teigtaschen"
             description="Mit Schwarzem-Bohnenmus und Käse oder mit Hühnchen, Curry und Kokosnuss oder mit Pulled Pork"
-            image="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=400&h=300&fit=crop"
+            image="https://images.unsplash.com/photo-1666613710176-2596ff0c844b?w=400&h=300&fit=crop"
           />
 
           <MenuItemCard
@@ -471,44 +471,6 @@
         </div>
       </section>
     </div>
-
-    <!-- CTA Section -->
-    <section
-      class="relative py-24 bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground overflow-hidden"
-    >
-      <div
-        class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?w=1920&h=1080&fit=crop')] bg-cover bg-center opacity-10"
-      ></div>
-      <div class="relative container px-4 md:px-6 text-center">
-        <div class="max-w-3xl mx-auto">
-          <div class="text-6xl mb-6">🇨🇺</div>
-          <h2 class="text-4xl md:text-6xl font-bold mb-6 leading-tight">
-            Bereit für ein kubanisches
-            <span class="block text-primary-foreground/80">Abenteuer?</span>
-          </h2>
-          <p class="text-xl md:text-2xl mb-12 opacity-90 leading-relaxed">
-            Besuche uns und erlebe die authentischen Aromen Kubas - frisch
-            zubereitet mit Leidenschaft und Tradition
-          </p>
-          <div class="flex flex-col sm:flex-row gap-6 justify-center">
-            <Button
-              size="lg"
-              variant="secondary"
-              class="text-lg px-8 py-4 rounded-full"
-            >
-              📍 Standort finden
-            </Button>
-            <Button
-              size="lg"
-              variant="outline"
-              class="text-lg px-8 py-4 rounded-full border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary transition-all duration-200"
-            >
-              🛒 Jetzt bestellen
-            </Button>
-          </div>
-        </div>
-      </div>
-    </section>
   </div>
 </template>
 
