@@ -6,13 +6,13 @@
           Authentische Kubanische Küche
         </h2>
         <p class="text-muted-foreground max-w-3xl mx-auto text-lg">
-          Von traditioneller Ropa Vieja bis hin zu knusprigen Tostones – erlebe
-          die vielfältigen Aromen der Karibik mit unseren handgemachten
-          Spezialitäten.
+          Von unserem Nationalgericht Ropa Vieja bis zu hausgemachten Empanadas
+          – erlebe authentische kubanische Küche mit frischen Zutaten und
+          traditionellen Rezepten.
         </p>
       </div>
 
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6 mb-8">
         <div
           v-for="category in menuCategories"
           :key="category.name"
@@ -54,23 +54,33 @@ interface MenuCategory {
 
 const menuCategories: MenuCategory[] = [
   {
-    name: 'Hauptgerichte',
-    description: 'Ropa Vieja, Mojo Pork, Picadillo',
+    name: 'Picaderas',
+    description: 'Empanadillas, Croquetas, Quipes, Yuca Rellena',
+    icon: '🥟',
+  },
+  {
+    name: 'Platos Fuertes',
+    description: 'Ropa Vieja Bowl, Pollo Caribeño Bowl',
     icon: '🍖',
   },
   {
-    name: 'Sandwiches',
-    description: 'Cubano, Medianoche, Pan con Lechón',
+    name: 'Sandguiches',
+    description: 'El Cubano, Havana Night, Asere Que Bola',
     icon: '🥪',
   },
   {
-    name: 'Beilagen',
-    description: 'Tostones, Yuca, Schwarze Bohnen',
-    icon: '🍌',
+    name: 'Hamburguesas',
+    description: 'Frita Cubana, La Vegetariana',
+    icon: '🍔',
   },
   {
-    name: 'Desserts',
-    description: 'Tres Leches, Flan, Churros',
+    name: 'Beilagen & Saucen',
+    description: 'Maniok-Pommes, Mojo Cubano, Piñita',
+    icon: '🍟',
+  },
+  {
+    name: 'Postres',
+    description: 'Tres Leches, Mini Churros Rellenos',
     icon: '🍰',
   },
 ]
