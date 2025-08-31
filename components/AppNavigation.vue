@@ -29,18 +29,18 @@
           Menü
         </NuxtLink>
         <NuxtLink
-          to="/about"
-          class="transition-colors hover:text-foreground/80 text-foreground/60"
+          to="/catering"
+          class="transition-colors hover:text-foreground/80 text-foreground/60 font-semibold"
           active-class="text-foreground"
         >
-          Über Uns
+          Catering
         </NuxtLink>
         <NuxtLink
-          to="/locations"
+          to="/business"
           class="transition-colors hover:text-foreground/80 text-foreground/60"
           active-class="text-foreground"
         >
-          Standorte
+          Business
         </NuxtLink>
         <NuxtLink
           to="/events"
@@ -124,20 +124,20 @@
           Menü
         </NuxtLink>
         <NuxtLink
-          to="/about"
-          class="block px-2 py-2 text-sm font-medium transition-colors hover:text-foreground/80 text-foreground/60"
+          to="/catering"
+          class="block px-2 py-2 text-sm font-semibold transition-colors hover:text-foreground/80 text-foreground/60"
           active-class="text-foreground"
           @click="closeMobileMenu"
         >
-          Über Uns
+          Catering
         </NuxtLink>
         <NuxtLink
-          to="/locations"
+          to="/business"
           class="block px-2 py-2 text-sm font-medium transition-colors hover:text-foreground/80 text-foreground/60"
           active-class="text-foreground"
           @click="closeMobileMenu"
         >
-          Standorte
+          Business
         </NuxtLink>
         <NuxtLink
           to="/events"
