@@ -87,11 +87,4 @@ export default defineNuxtConfig({
       ],
     },
   },
-
-  // Sitemap and robots
-  nitro: {
-    prerender: {
-      routes: ['/sitemap.xml', '/robots.txt'],
-    },
-  },
 })
