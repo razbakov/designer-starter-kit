@@ -64,40 +64,34 @@
         <div class="lg:col-span-1 order-1 lg:order-1">
           <div class="lg:sticky lg:top-8">
             <img
-              src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop&crop=center"
-              alt="Event cover"
+              src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=400&h=400&fit=crop&crop=center"
+              alt="Deutschland Dance Festival 2025"
               class="w-full aspect-square rounded-lg shadow-sm"
             />
 
             <!-- Hosted By Section - Desktop Only -->
             <div class="hidden lg:block mt-6">
               <h3 class="text-sm font-medium text-muted-foreground mb-3">
-                Hosted By
+                Organized By
               </h3>
               <div class="space-y-3">
                 <div class="flex items-center gap-3">
                   <div
-                    class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center"
+                    class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center"
                   >
-                    <span class="text-white text-sm font-medium">R</span>
+                    <span class="text-white text-sm font-medium">D</span>
                   </div>
-                  <span class="text-sm font-medium">Robina von Stein</span>
+                  <span class="text-sm font-medium">DDF Organization Team</span>
                 </div>
                 <div class="flex items-center gap-3">
                   <div
-                    class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center"
+                    class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center"
                   >
-                    <span class="text-white text-sm font-medium">P</span>
+                    <span class="text-white text-sm font-medium">M</span>
                   </div>
-                  <span class="text-sm font-medium">Philipp Kirchhoff</span>
-                </div>
-                <div class="flex items-center gap-3">
-                  <div
-                    class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center"
+                  <span class="text-sm font-medium"
+                    >Meet and Dance Tanzschule</span
                   >
-                    <span class="text-white text-sm font-medium">E</span>
-                  </div>
-                  <span class="text-sm font-medium">Elisabeth Schrey</span>
                 </div>
               </div>
 
@@ -154,65 +148,90 @@
               variant="secondary"
               class="bg-orange-100 text-orange-800 border-orange-200"
             >
-              📍 Featured in Munich
+              🕺 Featured Dance Festival
             </Badge>
           </div>
 
           <!-- Event Title -->
           <h1 class="text-3xl lg:text-4xl font-bold text-foreground mb-6">
-            Energy Morning Run and/or Coffee @Bits & Pretzels
+            DDF 2025 – Deutschland Dance Festival
           </h1>
 
           <!-- Event Meta Info -->
           <div class="space-y-4 mb-8">
-            <div class="flex items-start gap-3">
-              <div
-                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center border"
-              >
-                <span class="text-lg font-bold text-primary">29</span>
-              </div>
-              <div>
-                <p class="font-medium text-foreground">Monday, September 29</p>
-                <p class="text-sm text-muted-foreground">7:30 AM - 9:00 AM</p>
-              </div>
-            </div>
+            <!-- Event Schedule -->
+            <EventSchedule
+              :schedule="[
+                {
+                  date: 'Friday, October 17th, 2025',
+                  startTime: '6:00 PM',
+                  endTime: '4:00 AM',
+                },
+                {
+                  date: 'Saturday, October 18th, 2025',
+                  startTime: '1:30 PM',
+                  endTime: '5:00 AM',
+                },
+              ]"
+            />
 
             <div class="flex items-start gap-3">
               <div
-                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center border"
+                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center border border-orange-200"
               >
-                <span class="text-lg">📍</span>
+                <Icon name="mdi:map-marker" class="w-6 h-6 text-orange-300" />
               </div>
               <div>
-                <p class="font-medium text-foreground">LAP COFFEE</p>
-                <p class="text-sm text-muted-foreground">München, Bayern</p>
+                <p class="font-medium text-foreground">
+                  Meet and Dance Tanzschule
+                </p>
+                <p class="text-sm text-muted-foreground">
+                  Münchner Straße 87b, 85221 Dachau
+                </p>
               </div>
             </div>
           </div>
 
           <!-- Registration Section -->
           <div class="bg-muted/30 rounded-lg p-6 mb-8">
-            <h3 class="font-semibold text-foreground mb-2">Registration</h3>
+            <h3 class="font-semibold text-foreground mb-2">
+              Tickets & Registration
+            </h3>
             <p class="text-sm text-muted-foreground mb-4">
-              Welcome! To join the event, please register below.
+              Entry only with Fullpass / Day-Pass / Party-Pass or Social-Pass.
+              By purchasing a pass, you agree to photos and videos being used
+              for promotional purposes.
             </p>
 
-            <div class="flex items-center gap-3 mb-4">
-              <div
-                class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center"
-              >
-                <span class="text-white text-sm font-medium">A</span>
+            <div class="space-y-3 mb-4">
+              <div class="flex justify-between items-center">
+                <span class="text-sm font-medium"
+                  >Super Early Bird (Jan 1 - Apr 30)</span
+                >
+                <span class="text-sm text-muted-foreground">85€ / 160€</span>
               </div>
-              <div>
-                <p class="text-sm font-medium">Aleksey Razbakov</p>
-                <p class="text-xs text-muted-foreground">
-                  razbakov.aleksey@gmail.com
-                </p>
+              <div class="flex justify-between items-center">
+                <span class="text-sm font-medium"
+                  >Early Bird (Jul 1 - Aug 31)</span
+                >
+                <span class="text-sm text-muted-foreground">95€ / 180€</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm font-medium"
+                  >Normal Fullpass (Sep 1 - Sep 30)</span
+                >
+                <span class="text-sm text-muted-foreground">99€ / 190€</span>
+              </div>
+              <div class="flex justify-between items-center">
+                <span class="text-sm font-medium"
+                  >Late Bird (Oct 1 - Oct 17)</span
+                >
+                <span class="text-sm text-muted-foreground">120€ / 200€</span>
               </div>
             </div>
 
             <Button class="w-full bg-purple-600 hover:bg-purple-700 text-white">
-              One-Click RSVP
+              Get Your Tickets
             </Button>
           </div>
 
@@ -223,60 +242,195 @@
               class="prose prose-sm max-w-none text-muted-foreground space-y-4"
             >
               <p>
-                Contrarian Ventures together with DeepTech & Climate Fonds and
-                Allianz Climate team are inviting you to kick off Bits &
-                Pretzels the right way: fresh air, good energy, and even better
-                people.
-              </p>
-
-              <p>
-                Meet us Monday morning at 7:30 in front of Lap Coffee (you can
-                drop your bags inside). We'll take a relaxed 6 km loop through
-                the Englischer Garten, then return to Lap for coffee &
-                croissants, perfect fuel for the week ahead.
-              </p>
-
-              <p>
-                If you don't feel like running, pop by around 8 for just coffee
-                and carbs! Some of our team will be there too!
-              </p>
-
-              <p>
-                No racing, no pressure, just a friendly pace, good
-                conversations, and time to connect around climate, energy, and
-                deep tech before the conference buzz takes over.
+                Our concept combines high dance quality, an inclusive social
+                atmosphere, and active care for our participants. We believe
+                that dance is not only an art form but also an opportunity to
+                connect with others, grow together, and create an environment
+                where everyone feels seen, respected, and supported.
               </p>
 
               <div class="space-y-2 my-4">
                 <p class="flex items-center gap-2">
-                  <span class="text-yellow-500">👋</span>
-                  <span>All levels welcome</span>
+                  <span class="text-yellow-500">🕺</span>
+                  <span>High dance quality with international teachers</span>
                 </p>
                 <p class="flex items-center gap-2">
-                  <span class="text-yellow-500">☕</span>
-                  <span>Post-run refuel at Lap</span>
+                  <span class="text-yellow-500">🤝</span>
+                  <span>Inclusive social atmosphere</span>
                 </p>
                 <p class="flex items-center gap-2">
-                  <span class="text-yellow-500">⚡</span>
-                  <span>Your green-energy boost for a hectic week</span>
+                  <span class="text-yellow-500">❤️</span>
+                  <span
+                    >Active care for participants - "Caring is Sharing"</span
+                  >
+                </p>
+                <p class="flex items-center gap-2">
+                  <span class="text-yellow-500">🚫</span>
+                  <span>Zero tolerance for discrimination</span>
                 </p>
               </div>
 
-              <p>
-                Come run, connect, and start Bits & Pretzels with vibe &
-                purpose.
-              </p>
+              <!-- Kizomba Section -->
+              <div class="bg-muted/20 rounded-lg p-4 my-6">
+                <h4 class="font-semibold text-foreground mb-3">
+                  🎵 Kizomba Artists & DJs
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <p class="font-medium mb-2">Teachers:</p>
+                    <ul class="text-sm space-y-1">
+                      <li>JP & Stephy (FR)</li>
+                      <li>Jin & Sonja (FR / AT)</li>
+                      <li>Jeff & Ghys (FR)</li>
+                      <li>Sorin & Kathlen (GER)</li>
+                      <li>Sani Groovemaster (CZE)</li>
+                      <li>Gloire Musenga (FR)</li>
+                      <li>George & Iva (GER)</li>
+                      <li>Fajul (DE)</li>
+                      <li>Donald Wilson & Claudia (CH / GER)</li>
+                      <li>Maja (DE)</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="font-medium mb-2">DJs:</p>
+                    <ul class="text-sm space-y-1">
+                      <li>DJ Remcy</li>
+                      <li>DJ Sorin</li>
+                      <li>DJ Roberto</li>
+                      <li>DJ Charley Raymdtc</li>
+                      <li>DJ Saul</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
 
-              <p class="font-medium">xx</p>
-              <p class="font-medium">Elisabeth, Philipp + Robina</p>
+              <!-- Salsa Section -->
+              <div class="bg-muted/20 rounded-lg p-4 my-6">
+                <h4 class="font-semibold text-foreground mb-3">
+                  🎺 Salsa Artists & DJs
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <p class="font-medium mb-2">Artists:</p>
+                    <ul class="text-sm space-y-1">
+                      <li>Peyman (GER)</li>
+                      <li>Milaila (IT)</li>
+                      <li>Joycce (GER)</li>
+                      <li>Anzo & Bella (GER)</li>
+                      <li>Shahin (GER)</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="font-medium mb-2">DJs:</p>
+                    <ul class="text-sm space-y-1">
+                      <li>DJ Mik & Jorge</li>
+                      <li>Djane Elena</li>
+                      <li>DJ Saul</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bachata Section -->
+              <div class="bg-muted/20 rounded-lg p-4 my-6">
+                <h4 class="font-semibold text-foreground mb-3">
+                  🎶 Bachata Artists & DJs
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  <div>
+                    <p class="font-medium mb-2">Artists:</p>
+                    <ul class="text-sm space-y-1">
+                      <li>Alex & Lu (GER)</li>
+                      <li>Johann & Anastasiia (GER)</li>
+                      <li>Philipp & Anastasiia (GER)</li>
+                      <li>Jermaine & Melina (GER)</li>
+                      <li>Bruno & Sonja (GER)</li>
+                      <li>Tobias & Sylvia (GER)</li>
+                      <li>Erland & Larissa (GER)</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="font-medium mb-2">DJs:</p>
+                    <ul class="text-sm space-y-1">
+                      <li>DJ Tomquez</li>
+                      <li>DJ Bullet</li>
+                      <li>DJ Rob</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Our Concept -->
+              <div class="bg-muted/20 rounded-lg p-4 my-6">
+                <h4 class="font-semibold text-foreground mb-3">
+                  🎯 Our Concept in Detail
+                </h4>
+                <div class="space-y-4">
+                  <div>
+                    <p class="font-medium">1. Quality</p>
+                    <ul class="text-sm mt-2 space-y-1 ml-4">
+                      <li>
+                        • Top-notch dance school environment with optimal floor
+                        and sound system
+                      </li>
+                      <li>• Internationally experienced teachers</li>
+                      <li>
+                        • Group coaching sessions with limited spots for
+                        individual feedback
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="font-medium">2. Social Atmosphere</p>
+                    <ul class="text-sm mt-2 space-y-1 ml-4">
+                      <li>
+                        • Proven party concept from Austria - ETHOS powered by
+                        Kizcare
+                      </li>
+                      <li>
+                        • Teachers as role models fostering inclusive atmosphere
+                      </li>
+                      <li>
+                        • Carefully selected social dancers with positive
+                        mindset
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <p class="font-medium">3. Caring - Well-being</p>
+                    <ul class="text-sm mt-2 space-y-1 ml-4">
+                      <li>
+                        • "Caring is Sharing" - focus on participant well-being
+                      </li>
+                      <li>
+                        • Zero tolerance for discrimination - safe space for
+                        everyone
+                      </li>
+                      <li>
+                        • Refreshments and food available to keep participants
+                        energized
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <p class="text-sm italic">
+                Name changes are possible for an additional fee of 15€ until
+                September 31, 2025. Tickets will also be available at the door,
+                but at higher prices.
+              </p>
             </div>
           </div>
 
           <!-- Tags -->
           <div class="mb-8">
             <div class="flex flex-wrap gap-2">
-              <Badge variant="outline" class="text-xs"># Climate</Badge>
-              <Badge variant="outline" class="text-xs"># Fitness</Badge>
+              <Badge variant="outline" class="text-xs"># Kizomba</Badge>
+              <Badge variant="outline" class="text-xs"># Salsa</Badge>
+              <Badge variant="outline" class="text-xs"># Bachata</Badge>
+              <Badge variant="outline" class="text-xs"># Dance Festival</Badge>
+              <Badge variant="outline" class="text-xs"># Social Dancing</Badge>
             </div>
           </div>
 
@@ -284,9 +438,11 @@
           <div>
             <h3 class="font-semibold text-foreground mb-4">Location</h3>
             <div class="bg-muted/30 rounded-lg p-4">
-              <h4 class="font-medium text-foreground">LAP COFFEE</h4>
+              <h4 class="font-medium text-foreground">
+                Meet and Dance Tanzschule
+              </h4>
               <p class="text-sm text-muted-foreground">
-                Barer Str. 54, 80799 München, Germany
+                Münchner Straße 87b, 85221 Dachau, Germany
               </p>
             </div>
           </div>
@@ -298,32 +454,24 @@
         <!-- Hosted By Section -->
         <div>
           <h3 class="text-sm font-medium text-muted-foreground mb-3">
-            Hosted By
+            Organized By
           </h3>
           <div class="space-y-3">
             <div class="flex items-center gap-3">
               <div
-                class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center"
+                class="w-8 h-8 bg-red-500 rounded-full flex items-center justify-center"
               >
-                <span class="text-white text-sm font-medium">R</span>
+                <span class="text-white text-sm font-medium">D</span>
               </div>
-              <span class="text-sm font-medium">Robina von Stein</span>
+              <span class="text-sm font-medium">DDF Organization Team</span>
             </div>
             <div class="flex items-center gap-3">
               <div
-                class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center"
+                class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center"
               >
-                <span class="text-white text-sm font-medium">P</span>
+                <span class="text-white text-sm font-medium">M</span>
               </div>
-              <span class="text-sm font-medium">Philipp Kirchhoff</span>
-            </div>
-            <div class="flex items-center gap-3">
-              <div
-                class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center"
-              >
-                <span class="text-white text-sm font-medium">E</span>
-              </div>
-              <span class="text-sm font-medium">Elisabeth Schrey</span>
+              <span class="text-sm font-medium">Meet and Dance Tanzschule</span>
             </div>
           </div>
         </div>
