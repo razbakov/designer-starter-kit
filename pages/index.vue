@@ -61,16 +61,16 @@
         class="grid grid-cols-1 lg:grid-cols-3 gap-6 lg:gap-8 max-w-4xl mx-auto"
       >
         <!-- Left Column - Event Image -->
-        <div class="lg:col-span-1 order-2 lg:order-1">
+        <div class="lg:col-span-1 order-1 lg:order-1">
           <div class="lg:sticky lg:top-8">
             <img
               src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&h=300&fit=crop&crop=center"
               alt="Event cover"
-              class="w-full h-64 lg:h-80 object-cover rounded-lg shadow-sm"
+              class="w-full aspect-square rounded-lg shadow-sm"
             />
 
-            <!-- Hosted By Section -->
-            <div class="mt-6">
+            <!-- Hosted By Section - Desktop Only -->
+            <div class="hidden lg:block mt-6">
               <h3 class="text-sm font-medium text-muted-foreground mb-3">
                 Hosted By
               </h3>
@@ -147,7 +147,7 @@
         </div>
 
         <!-- Right Column - Event Details -->
-        <div class="lg:col-span-2 order-1 lg:order-2">
+        <div class="lg:col-span-2 order-2 lg:order-2">
           <!-- Featured Badge -->
           <div class="mb-4">
             <Badge
@@ -167,7 +167,7 @@
           <div class="space-y-4 mb-8">
             <div class="flex items-start gap-3">
               <div
-                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center"
+                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center border"
               >
                 <span class="text-lg font-bold text-primary">29</span>
               </div>
@@ -179,7 +179,7 @@
 
             <div class="flex items-start gap-3">
               <div
-                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center"
+                class="w-12 h-12 bg-muted rounded-lg flex items-center justify-center border"
               >
                 <span class="text-lg">📍</span>
               </div>
@@ -290,6 +290,84 @@
               </p>
             </div>
           </div>
+        </div>
+      </div>
+
+      <!-- Hosted By and Going Section - Mobile Bottom, Desktop Sidebar -->
+      <div class="lg:hidden mt-8 space-y-8">
+        <!-- Hosted By Section -->
+        <div>
+          <h3 class="text-sm font-medium text-muted-foreground mb-3">
+            Hosted By
+          </h3>
+          <div class="space-y-3">
+            <div class="flex items-center gap-3">
+              <div
+                class="w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center"
+              >
+                <span class="text-white text-sm font-medium">R</span>
+              </div>
+              <span class="text-sm font-medium">Robina von Stein</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center"
+              >
+                <span class="text-white text-sm font-medium">P</span>
+              </div>
+              <span class="text-sm font-medium">Philipp Kirchhoff</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <div
+                class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center"
+              >
+                <span class="text-white text-sm font-medium">E</span>
+              </div>
+              <span class="text-sm font-medium">Elisabeth Schrey</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Going Count -->
+        <div>
+          <p class="text-sm font-medium text-foreground mb-2">60 Going</p>
+          <div class="flex items-center gap-1">
+            <div class="flex -space-x-2">
+              <div
+                class="w-6 h-6 bg-red-500 rounded-full border-2 border-background"
+              ></div>
+              <div
+                class="w-6 h-6 bg-blue-500 rounded-full border-2 border-background"
+              ></div>
+              <div
+                class="w-6 h-6 bg-green-500 rounded-full border-2 border-background"
+              ></div>
+              <div
+                class="w-6 h-6 bg-purple-500 rounded-full border-2 border-background"
+              ></div>
+            </div>
+            <span class="text-xs text-muted-foreground ml-2"
+              >Jerrit Jungmann, Victor Szabo and 58 others</span
+            >
+          </div>
+        </div>
+
+        <!-- Contact Actions -->
+        <div class="space-y-2">
+          <Button
+            variant="ghost"
+            size="sm"
+            class="w-full justify-start text-muted-foreground"
+          >
+            Contact the Host
+          </Button>
+          <Button
+            variant="ghost"
+            size="sm"
+            class="w-full justify-start text-muted-foreground"
+          >
+            Report Event
+          </Button>
         </div>
       </div>
     </main>
