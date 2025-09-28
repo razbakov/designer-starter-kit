@@ -203,32 +203,11 @@
               for promotional purposes.
             </p>
 
-            <div class="space-y-3 mb-4">
-              <div class="flex justify-between items-center">
-                <span class="text-sm font-medium"
-                  >Super Early Bird (Jan 1 - Apr 30)</span
-                >
-                <span class="text-sm text-muted-foreground">85€ / 160€</span>
-              </div>
-              <div class="flex justify-between items-center">
-                <span class="text-sm font-medium"
-                  >Early Bird (Jul 1 - Aug 31)</span
-                >
-                <span class="text-sm text-muted-foreground">95€ / 180€</span>
-              </div>
-              <div class="flex justify-between items-center">
-                <span class="text-sm font-medium"
-                  >Normal Fullpass (Sep 1 - Sep 30)</span
-                >
-                <span class="text-sm text-muted-foreground">99€ / 190€</span>
-              </div>
-              <div class="flex justify-between items-center">
-                <span class="text-sm font-medium"
-                  >Late Bird (Oct 1 - Oct 17)</span
-                >
-                <span class="text-sm text-muted-foreground">120€ / 200€</span>
-              </div>
-            </div>
+            <!-- Price Increase Timer -->
+            <PriceIncreaseTimer
+              target-date="2025-09-31T23:59:59"
+              message="Early Bird pricing ends soon! Secure your spot before prices increase."
+            />
 
             <Button class="w-full bg-purple-600 hover:bg-purple-700 text-white">
               Get Your Tickets
