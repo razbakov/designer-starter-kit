@@ -1,15 +1,13 @@
 <template>
-  <div class="min-h-screen bg-background">
+  <div class="min-h-screen bg-muted">
     <!-- Header -->
-    <header
-      class="border-b border-border bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60"
-    >
+    <header>
       <div class="container mx-auto px-4 py-4">
         <nav class="flex items-center justify-between">
           <div class="flex items-center gap-6">
             <div class="flex items-center gap-2">
               <div class="w-6 h-6 bg-primary rounded"></div>
-              <span class="font-semibold">Luma</span>
+              <span class="font-semibold">WeDance</span>
             </div>
             <div class="hidden md:flex items-center gap-6 text-sm">
               <a
