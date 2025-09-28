@@ -160,20 +160,43 @@
           <!-- Event Meta Info -->
           <div class="space-y-4 mb-8">
             <!-- Event Schedule -->
-            <EventSchedule
-              :schedule="[
-                {
-                  date: 'Friday, October 17th, 2025',
-                  startTime: '6:00 PM',
-                  endTime: '4:00 AM',
-                },
-                {
-                  date: 'Saturday, October 18th, 2025',
-                  startTime: '1:30 PM',
-                  endTime: '5:00 AM',
-                },
-              ]"
-            />
+            <div class="space-y-4">
+              <div class="flex items-center justify-between">
+                <EventSchedule
+                  :schedule="[
+                    {
+                      date: 'Friday, October 17th, 2025',
+                      startTime: '6:00 PM',
+                      endTime: '4:00 AM',
+                    },
+                    {
+                      date: 'Saturday, October 18th, 2025',
+                      startTime: '1:30 PM',
+                      endTime: '5:00 AM',
+                    },
+                  ]"
+                />
+                <Button
+                  variant="outline"
+                  size="sm"
+                  @click="showSchedule = !showSchedule"
+                  class="flex-shrink-0 ml-4"
+                >
+                  <Icon
+                    :name="
+                      showSchedule ? 'mdi:chevron-up' : 'mdi:calendar-clock'
+                    "
+                    class="w-4 h-4 mr-2"
+                  />
+                  {{ showSchedule ? 'Hide Schedule' : 'See Schedule' }}
+                </Button>
+              </div>
+
+              <!-- Detailed Festival Schedule -->
+              <div v-if="showSchedule" class="mt-6">
+                <FestivalSchedule />
+              </div>
+            </div>
 
             <div class="flex items-start gap-3">
               <div
@@ -215,7 +238,7 @@
           </div>
 
           <!-- About Event -->
-          <div class="mb-8">
+          <div id="about" class="mb-8">
             <h3 class="font-semibold text-foreground mb-4">About Event</h3>
             <div
               class="prose prose-sm max-w-none text-muted-foreground space-y-4"
@@ -250,7 +273,7 @@
               </div>
 
               <!-- Kizomba Section -->
-              <div class="bg-muted/20 rounded-lg p-4 my-6">
+              <div id="artists" class="bg-muted/20 rounded-lg p-4 my-6">
                 <h4 class="font-semibold text-foreground mb-3">
                   🎵 Kizomba Artists & DJs
                 </h4>
@@ -414,7 +437,7 @@
           </div>
 
           <!-- Location -->
-          <div>
+          <div id="location">
             <h3 class="font-semibold text-foreground mb-4">Location</h3>
             <div class="bg-muted/30 rounded-lg p-4">
               <h4 class="font-medium text-foreground">
@@ -550,3 +573,7 @@
     </footer>
   </div>
 </template>
+
+<script setup lang="ts">
+const showSchedule = ref(false)
+</script>
